@@ -1,0 +1,7 @@
+project_id = "qkdybuejzrnisoaifupz"
+
+[functions.agent-keys]
+verify_jwt = false
+
+[functions.save-link]
+verify_jwt = false

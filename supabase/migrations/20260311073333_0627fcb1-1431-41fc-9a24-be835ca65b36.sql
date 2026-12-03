@@ -1,0 +1,1 @@
+UPDATE links SET main_category = 'Ai' WHERE main_category = 'AI';

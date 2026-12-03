@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
+
+@layer base {
+  :root {
+    --background: 240 14% 97%;
+    --foreground: 240 6% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 6% 10%;
+
+    --primary: 256 93% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 12% 93%;
+    --secondary-foreground: 240 6% 12%;
+
+    --muted: 240 12% 93%;
+    --muted-foreground: 240 4% 44%;
+
+    --accent: 240 12% 92%;
+    --accent-foreground: 240 6% 10%;
+
+    --destructive: 0 84% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 8% 88%;
+    --input: 240 10% 89%;
+    --ring: 256 93% 53%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 240 14% 95%;
+
+    --sidebar-foreground: 240 5% 22%;
+
+    --sidebar-primary: 256 93% 53%;
+
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 261 100% 94%;
+
+    --sidebar-accent-foreground: 256 93% 53%;
+
+    --sidebar-border: 240 8% 88%;
+
+    --sidebar-ring: 256 93% 53%;
+
+    --brand: 256 100% 57%;
+    --brand-foreground: 0 0% 100%;
+    --brand-accent: 256 93% 53%;
+    --sheet-surface: 240 16% 96%;
+    --sheet-group: 0 0% 100%;
+    --sheet-input: 240 12% 93%;
+  }
+
+  .dark {
+    --background: 240 6% 7%;
+    --foreground: 0 0% 96%;
+
+    --card: 240 5% 12%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 240 5% 14%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 256 100% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 18%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 240 5% 18%;
+    --muted-foreground: 240 4% 62%;
+
+    --accent: 240 5% 20%;
+    --accent-foreground: 0 0% 96%;
+
+    --destructive: 0 74% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 5% 21%;
+    --input: 240 5% 22%;
+    --ring: 256 100% 64%;
+    --sidebar-background: 240 6% 9%;
+    --sidebar-foreground: 240 5% 92%;
+    --sidebar-primary: 256 100% 64%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 261 100% 94%;
+    --sidebar-accent-foreground: 256 93% 53%;
+    --sidebar-border: 240 5% 18%;
+    --sidebar-ring: 256 100% 64%;
+
+    --brand: 256 100% 62%;
+    --brand-foreground: 0 0% 100%;
+    --brand-accent: 256 93% 53%;
+    --sheet-surface: 240 6% 10%;
+    --sheet-group: 240 5% 15%;
+    --sheet-input: 240 5% 21%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .apple-sheet-font {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}

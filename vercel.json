@@ -1,0 +1,16 @@
+{
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/__l5e/assets-v1/:path*",
+      "destination": "https://nofomohub.lovable.app/__l5e/assets-v1/:path*"
+    },
+    {
+      "source": "/((?!assets/|favicon\\.|manifest\\.webmanifest$|robots\\.txt$|placeholder\\.svg$|__l5e/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
